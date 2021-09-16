@@ -14,14 +14,14 @@
 <img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner/11_notes_page.png" width="250">
 
 ## Annual planner, months on side
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/01_annual.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/02_quarter.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/03_month.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/04_week.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/05_day.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/06_day_notes.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/07_day_reflect.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/08_todos_index.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/09_todos_page.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/10_notes_index.png" width="300">
-<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/11_notes_page.png" width="300">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/01_annual.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/02_quarter.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/03_month.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/04_week.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/05_day.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/06_day_notes.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/07_day_reflect.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/08_todos_index.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/09_todos_page.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/10_notes_index.png" width="280">
+<img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner.daily-with-cal/11_notes_page.png" width="280">
