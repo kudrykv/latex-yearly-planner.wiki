@@ -1,5 +1,7 @@
 # The PDF planner
 
+These planners are the best fit for Supernote A5X and ReMarkable with DDVK because of the exact page sizes used for these PDFs. It surely can be used on other devices. In the end, it is just a PDF.
+
 ## [[Annual planner, breadcrumbs header]]
 <img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner/01_annual.png" width="290">
 <img src="https://github.com/kudrykv/latex-yearly-planner/blob/main/examples/pictures/sn_a5x.planner/02_quarter.png" width="290">
