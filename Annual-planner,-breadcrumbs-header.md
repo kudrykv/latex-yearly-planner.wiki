@@ -1,5 +1,6 @@
 There are a few PDFs modified to fit best on one of these devices:
 - Supernote A5X: [2021](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.6/2021.sn_a5x.planner.pdf), [2022](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.6/2022.sn_a5x.planner.pdf);
+- ReMarkable 2: [2021](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.7/2021.rm2.planner.pdf), [2022](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.7/2022.rm2.planner.pdf);
 - ReMarkable 2 with DDVK: [2021, right-handed](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.6/2021.rm2_ddvk.planner.pdf), [2021, left-handed](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.6/2021.rm2_ddvk_lh.planner.pdf), [2022, right-handed](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.6/2022.rm2_ddvk.planner.pdf), [2022, left-handed](https://github.com/kudrykv/latex-yearly-planner/releases/download/v0.0.6/2022.rm2_ddvk_lh.planner.pdf).
 
 ### Sections
